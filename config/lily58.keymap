@@ -34,7 +34,7 @@
 &kp ESCAPE  &trans           &trans           &trans           &trans           &trans                                        &trans                 &trans    &trans           &trans            &trans         &kp EQUAL
 &kp CAPS    &kp KP_NUMBER_1  &kp KP_N2        &kp KP_N3        &kp KP_NUMBER_4  &kp KP_NUMBER_5                               &trans                 &trans    &trans           &trans            &trans         &kp RBKT
 &trans      &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_NUMBER_0                               &kp LEFT_PARENTHESIS   &kp LBKT  &kp LEFT_BRACE   &kp LESS_THAN     &kp PIPE       &trans
-&trans      &kp KP_EQUAL     &kp KP_DIVIDE    &kp KP_MULTIPLY  &kp KP_MINUS     &kp KP_PLUS      &trans        &trans         &kp RIGHT_PARENTHESIS  &kp RBKT  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp BACKSLASH  &trans
+&trans      &kp EQUAL        &kp KP_DIVIDE    &kp KP_MULTIPLY  &kp KP_MINUS     &kp KP_PLUS      &trans        &trans         &kp RIGHT_PARENTHESIS  &kp RBKT  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp BACKSLASH  &trans
                                               &mo 3            &trans           &trans           &kp ESCAPE    &kp BACKSPACE  &trans                 &trans    &mo 3
             >;
         };
