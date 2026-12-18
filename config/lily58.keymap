@@ -28,6 +28,38 @@
         };
     };
 
+    behaviors {
+        lt_tap: lt_tap {
+            compatible = "zmk,behavior-hold-tap";
+            label = "LT_TAP";
+            bindings = <&mo>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            flavor = "tap-preferred";
+        };
+
+        lt_hold: lt_hold {
+            compatible = "zmk,behavior-hold-tap";
+            label = "LT_HOLD";
+            bindings = <&mo>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+        };
+
+        mt_bal: mt_bal {
+            compatible = "zmk,behavior-hold-tap";
+            label = "MT_BAL";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            flavor = "balanced";
+            hold-trigger-on-release;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -40,11 +72,11 @@
             //                     | ALT  | GUI  | LOWER|  SPACE |  | ENTER | RAISE| BSPC  | GUI   |
 
             bindings = <
-&mt LWIN ESCAPE  &kp N1  &kp N2  &kp N3     &kp N4     &kp N5                                       &kp N6     &kp N7     &kp N8     &kp N9   &kp N0    &mt RWIN MINUS
-&kp GRAVE        &kp Q   &kp W   &kp E      &kp R      &kp T                                        &kp Y      &kp U      &kp I      &kp O    &kp P     &kp LBKT
-&kp LCTRL        &kp A   &kp S   &kp D      &kp F      &kp G                                        &kp H      &kp J      &kp K      &kp L    &kp SEMI  &mt RCTRL SQT
-&kp LALT         &kp Z   &kp X   &kp C      &kp V      &kp B      &kp PAGE_DOWN    &kp PAGE_UP      &kp N      &kp M      &kp COMMA  &kp DOT  &kp FSLH  &kp RALT
-                                 &lt 2 TAB  &kp LSHFT  &kp SPACE  &lt 1 ENTER      &lt 1 BACKSPACE  &kp SPACE  &kp RSHFT  &lt 2 F12
+&mt_bal LWIN ESCAPE  &kp N1  &kp N2  &kp N3         &kp N4     &kp N5                                               &kp N6     &kp N7     &kp N8         &kp N9   &kp N0    &mt_bal RWIN MINUS
+&kp GRAVE            &kp Q   &kp W   &kp E          &kp R      &kp T                                                &kp Y      &kp U      &kp I          &kp O    &kp P     &kp LBKT
+&kp LCTRL            &kp A   &kp S   &kp D          &kp F      &kp G                                                &kp H      &kp J      &kp K          &kp L    &kp SEMI  &mt_bal RCTRL SQT
+&kp LALT             &kp Z   &kp X   &kp C          &kp V      &kp B      &kp PAGE_DOWN       &kp PAGE_UP           &kp N      &kp M      &kp COMMA      &kp DOT  &kp FSLH  &kp RALT
+                                     &lt_tap 2 TAB  &kp LSHFT  &kp SPACE  &lt_hold 1 ENTER    &lt_hold 1 BACKSPACE  &kp SPACE  &kp RSHFT  &lt_tap 2 F12
             >;
         };
 
@@ -67,10 +99,10 @@
             //                       |      |      |      |        |  |       |      |       |       |
 
             bindings = <
-&kp ESC       &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                                &kp F6          &kp F7          &kp F8           &kp F9         &kp F10          &kp F11
-&kp CAPSLOCK  &kp LC(N1)  &kp LC(N2)  &kp LC(N3)  &kp LA(N1)  &kp LA(N2)                            &kp C_MUTE      &kp C_VOL_DN    &kp C_VOLUME_UP  &kp C_BRI_DEC  &kp C_BRI_UP     &kp F12
-&kp LCTRL     &kp LC(N4)  &kp LC(N5)  &kp LC(N6)  &kp LA(N3)  &kp LA(N4)                            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW     &kp RIGHT      &trans           &kp RCTRL
-&kp LALT      &kp LC(N7)  &kp LC(N8)  &kp LC(N9)  &kp LA(N5)  &kp LA(N6)  &trans        &trans      &kp HOME        &kp PAGE_DOWN   &kp PG_UP        &kp END        &kp PRINTSCREEN  &kp RALT
+&kp ESC       &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                                &kp F6          &kp F7          &kp F8           &kp F9         &kp F10              &kp F11
+&kp CAPSLOCK  &kp LC(N1)  &kp LC(N2)  &kp LC(N3)  &kp LA(N1)  &kp LA(N2)                            &kp C_MUTE      &kp C_VOL_DN    &kp C_VOLUME_UP  &kp C_BRI_DEC  &kp C_BRI_UP         &kp F12
+&kp LCTRL     &kp LC(N4)  &kp LC(N5)  &kp LC(N6)  &kp LA(N3)  &kp LA(N4)                            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW     &kp RIGHT      &kp RC(PRINTSCREEN)  &kp RCTRL
+&kp LALT      &kp LC(N7)  &kp LC(N8)  &kp LC(N9)  &kp LA(N5)  &kp LA(N6)  &trans        &trans      &kp HOME        &kp PAGE_DOWN   &kp PG_UP        &kp END        &kp PRINTSCREEN      &kp RALT
                                       &trans      &trans      &trans      &kp ESCAPE    &kp DELETE  &trans          &trans          &trans
             >;
         };
