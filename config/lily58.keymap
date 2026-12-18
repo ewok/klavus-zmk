@@ -31,11 +31,11 @@
 
         down_layer {
             bindings = <
-&kp ESCAPE  &trans           &trans           &trans           &trans           &trans                                        &trans                 &trans    &trans           &trans            &trans         &kp EQUAL
-&kp CAPS    &kp KP_NUMBER_1  &kp KP_N2        &kp KP_N3        &kp KP_NUMBER_4  &kp KP_NUMBER_5                               &trans                 &trans    &trans           &trans            &trans         &kp RBKT
-&trans      &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_NUMBER_0                               &kp LEFT_PARENTHESIS   &kp LBKT  &kp LEFT_BRACE   &kp LESS_THAN     &kp PIPE       &trans
-&trans      &kp EQUAL        &kp KP_DIVIDE    &kp KP_MULTIPLY  &kp KP_MINUS     &kp KP_PLUS      &trans        &trans         &kp RIGHT_PARENTHESIS  &kp RBKT  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp BACKSLASH  &trans
-                                              &mo 3            &trans           &trans           &kp ESCAPE    &kp BACKSPACE  &trans                 &trans    &mo 3
+&kp ESCAPE  &kp EXCLAMATION  &kp AT_SIGN  &kp AMPERSAND    &kp CARET     &kp DOLLAR                                    &trans                 &trans          &trans           &trans            &trans    &kp EQUAL
+&kp CAPS    &kp KP_NUMBER_1  &kp KP_N2    &kp KP_N3        &kp KP_PLUS   &kp KP_MULTIPLY                               &kp PERCENT            &kp UNDERSCORE  &kp HASH         &kp BACKSLASH     &kp PIPE  &kp RBKT
+&trans      &kp KP_N4        &kp KP_N5    &kp KP_N6        &kp KP_MINUS  &kp KP_DIVIDE                                 &kp LEFT_PARENTHESIS   &kp LBKT        &kp LEFT_BRACE   &kp LESS_THAN     &trans    &trans
+&trans      &kp KP_N7        &kp KP_N8    &kp KP_MULTIPLY  &kp KP_N0     &kp EQUAL        &trans        &trans         &kp RIGHT_PARENTHESIS  &kp RBKT        &kp RIGHT_BRACE  &kp GREATER_THAN  &trans    &trans
+                                          &mo 3            &trans        &trans           &kp ESCAPE    &kp BACKSPACE  &trans                 &trans          &mo 3
             >;
         };
 
@@ -51,7 +51,7 @@
 &kp ESC       &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                           &kp F6          &kp F7          &kp F8           &kp F9         &kp F10       &kp F11
 &kp CAPSLOCK  &kp LC(N1)  &kp LC(N2)  &kp LC(N3)  &kp LA(N1)  &kp LA(N2)                       &kp C_MUTE      &kp C_VOL_DN    &kp C_VOLUME_UP  &kp C_BRI_DEC  &kp C_BRI_UP  &kp F12
 &trans        &kp LC(N4)  &kp LC(N5)  &kp LC(N6)  &kp LA(N3)  &kp LA(N4)                       &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW     &kp RIGHT      &trans        &trans
-&trans        &kp LC(N7)  &kp LC(N8)  &kp LC(N9)  &kp LA(N5)  &kp LA(N6)  &kp END    &kp HOME  &trans          &trans          &trans           &trans         &trans        &kp PRINTSCREEN
+&trans        &kp LC(N7)  &kp LC(N8)  &kp LC(N9)  &kp LA(N5)  &kp LA(N6)  &kp END    &kp HOME  &kp HOME        &kp PAGE_DOWN   &kp PG_UP        &kp END        &trans        &kp PRINTSCREEN
                                       &trans      &trans      &trans      &mo 3      &mo 3     &trans          &trans          &trans
             >;
         };
